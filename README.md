@@ -28,12 +28,10 @@ I'm a Systems Engineer and Backend Developer passionate about designing and buil
 1. ⬆️ Pushed undefined commit(s) to [LuisRamos-26/curso-jenkins](https://github.com/LuisRamos-26/curso-jenkins)<br>
 2. ⬆️ Pushed undefined commit(s) to [LuisRamos-26/curso-jenkins](https://github.com/LuisRamos-26/curso-jenkins)<br>
 3. ⬆️ Pushed undefined commit(s) to [LuisRamos-26/curso-jenkins](https://github.com/LuisRamos-26/curso-jenkins)<br>
-4. ⬆️ Pushed undefined commit(s) to [LuisRamos-26/github-actions-springboot](https://github.com/LuisRamos-26/github-actions-springboot)<br>
-5. ⬆️ Pushed undefined commit(s) to [LuisRamos-26/github-actions-springboot](https://github.com/LuisRamos-26/github-actions-springboot)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 10th, 2026, 2:28:19 AM
+Last Updated: Friday, December 11th, 2026, 5:22:12 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 
